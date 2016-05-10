@@ -6,4 +6,4 @@ O projeto [arduino-software-communication](https://github.com/labqui/arduino-sof
 _* Atenção: é recomendável o uso da IDE Visual Studio v15._
 
 ![Projeto para todos os tipos de arduino](https://github.com/labqui/usb-wifi-ethernet-arduino/blob/master/help/scheme.png)
-Figura 1 - Um só software pode ser implementado para gerir as ações de um arduino, independente do meio que ele irá se comunicar com o computador.
+**Figura 1 - Um só software pode ser implementado para gerir as ações de um arduino, independente do meio que ele irá se comunicar com o computador.**
