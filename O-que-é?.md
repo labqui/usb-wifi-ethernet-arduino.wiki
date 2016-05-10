@@ -5,4 +5,4 @@ O projeto [arduino-software-communication](https://github.com/labqui/arduino-sof
 
 _* Atenção: é recomendável o uso da IDE Visual Studio v15._
 
-![Projeto para todos os tipos de arduino](/help/scheme.png)
+![Projeto para todos os tipos de arduino](https://github.com/labqui/usb-wifi-ethernet-arduino/blob/master/help/scheme.png)
